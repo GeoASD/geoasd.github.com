@@ -1,6 +1,6 @@
 var proyectos_total={
 "type": "FeatureCollection",
-"name": "proyectos_totales_15122026",
+"name": "proyectos_totales",
 "crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
 "features": [
 {"type":"Feature","properties":{"id":173,"fid":null,"proyecto":"Central fotovoltaica Tamshiyacu 5 MW y línea de transmisión asociada","código":"PRY ELE 260001","sector":"Energía y Minas","tipo_de_se":"Modificación de la Declaración de Impacto Ambiental","departamen":"Loreto","provincia":"Maynas","distrito":"Fernando Lores","informaci":"Monitoreo ambiental","actividad":"Electricidad","lat":-4.0012718674849994,"long":-73.158979259403935},"geometry":{"type":"Point","coordinates":[-73.158979259403935,-4.001271867484999]}},
